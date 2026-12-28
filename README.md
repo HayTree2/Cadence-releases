@@ -33,14 +33,14 @@ Android is starting to block apps from developers Google has not verified, inclu
 **From a computer (no wait):** turn on **USB debugging** on the phone, connect it by cable, and with [Android platform tools](https://developer.android.com/tools/releases/platform-tools) run:
 
 ```sh
-adb install -r Cadence-0.1.0-arm64-v8a.apk
+adb install -r Cadence-1.1.0-arm64-v8a.apk
 ```
 
 The Android version works, but expect some bugs. It does **not** update itself; download the new file and install it over the old one.
 
 ## Install (Linux, 64-bit PC)
 
-The Linux version is early. It does not update itself.
+The Linux version is early. From 1.1.0 it offers **Update and restart** like Windows. If you have 0.1.0, install 1.1.0 by hand once. Updating the `.deb` asks for your password.
 
 ### Which file for your system
 
@@ -55,14 +55,14 @@ Only Ubuntu 26.04 has actually been tested. The rest follows from the system lib
 **The `.deb` file:** download the file ending in `.deb` from the [latest release](https://github.com/HayTree2/Cadence-releases/releases/latest), then in the folder you saved it:
 
 ```sh
-sudo apt install ./Cadence_0.1.0_amd64.deb
+sudo apt install ./Cadence_1.1.0_amd64.deb
 ```
 
 **The `.AppImage` file:** download it from the same page, then run:
 
 ```sh
-chmod +x Cadence_0.1.0_amd64.AppImage
-./Cadence_0.1.0_amd64.AppImage
+chmod +x Cadence_1.1.0_amd64.AppImage
+./Cadence_1.1.0_amd64.AppImage
 ```
 
 ## Getting started
@@ -70,12 +70,15 @@ chmod +x Cadence_0.1.0_amd64.AppImage
 - **Your own music:** press **Add Folder** (the folder button on a phone) and pick the folder with your songs.
 - **YouTube:** open **YouTube Search** and search, or paste a video or playlist link. No API key is needed; the first search takes a little longer.
 - **Keep a song:** add it to a playlist or like it. Search results are not saved otherwise.
+- **Fix a song:** right-click it and choose **Edit details** to change its title, artists, album, year or picture. Your files are not changed.
 
 ## Features
 
-- Your library with album art, ordered by album and track number
-- YouTube search and playlist import
-- Playlists with your own cropped pictures, liked songs and a queue
+- **Wrapped:** your top songs, artists, albums and minutes. It counts January 1 to December 5 and opens on December 6, and everything stays on your device. Update before January 1 to count the whole year.
+- Your library with album art, sorted by album, track number or release year
+- YouTube search for songs, albums, artists and playlists, with artist pages
+- Equalizer (on Android, for your own files only)
+- Playlists with your own cropped pictures, drag to re-arrange, total time, liked songs and a queue
 - Add to playlist, play next and more from the right-click menu
 - Your own background picture, accent colours, dark or light theme
 - Blossoms, fireflies or stars
