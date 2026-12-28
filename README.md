@@ -20,6 +20,23 @@ A music player for your own files and YouTube.
 
 The Android version is early: it has only been tested on an emulator. It does **not** update itself; download the new file and install it over the old one.
 
+## Install (Linux, 64-bit PC)
+
+The Linux version is early. **YouTube songs do not play on it yet**; your own music does. It does not update itself.
+
+**Ubuntu 24.04 or newer, Debian 13 or newer:** download the file ending in `.deb` from the [latest release](https://github.com/HayTree2/Cadence-releases/releases/latest), then in the folder you saved it:
+
+```sh
+sudo apt install ./Cadence_0.1.0_amd64.deb
+```
+
+**Ubuntu 26.04 or a similarly new system:** you can use the `.AppImage` file instead. It will not start on older ones.
+
+```sh
+chmod +x Cadence_0.1.0_amd64.AppImage
+./Cadence_0.1.0_amd64.AppImage
+```
+
 ## Getting started
 
 - **Your own music:** press **Add Folder** (the folder button on a phone) and pick the folder with your songs.
