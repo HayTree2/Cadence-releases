@@ -36,7 +36,7 @@ Android is starting to block apps from developers Google has not verified, inclu
 adb install -r Cadence-0.1.0-arm64-v8a.apk
 ```
 
-The Android version is early: it has only been tested on an emulator. It does **not** update itself; download the new file and install it over the old one.
+The Android version works, but expect some bugs. It does **not** update itself; download the new file and install it over the old one.
 
 ## Install (Linux, 64-bit PC)
 
