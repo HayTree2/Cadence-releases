@@ -64,3 +64,5 @@ chmod +x Cadence_0.1.0_amd64.AppImage
 - Keyboard shortcuts
 
 Cadence is not affiliated with or endorsed by YouTube.
+
+DM me for any suggestions or bugs.
