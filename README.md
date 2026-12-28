@@ -22,7 +22,7 @@ The Android version is early: it has only been tested on an emulator. It does **
 
 ## Install (Linux, 64-bit PC)
 
-The Linux version is early. **YouTube songs do not play on it yet**; your own music does. It does not update itself.
+The Linux version is early. It does not update itself.
 
 **Ubuntu 24.04 or newer, Debian 13 or newer:** download the file ending in `.deb` from the [latest release](https://github.com/HayTree2/Cadence-releases/releases/latest), then in the folder you saved it:
 
