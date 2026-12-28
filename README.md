@@ -63,4 +63,4 @@ chmod +x Cadence_0.1.0_amd64.AppImage
 - Blossoms, fireflies or stars
 - Keyboard shortcuts
 
-Cadence is not affiliated with or endorsed by YouTube. Its YouTube features do not follow YouTube's Terms of Service.
+Cadence is not affiliated with or endorsed by YouTube.
