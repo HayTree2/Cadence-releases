@@ -24,13 +24,23 @@ The Android version is early: it has only been tested on an emulator. It does **
 
 The Linux version is early. It does not update itself.
 
-**Ubuntu 24.04 or newer, Debian 13 or newer:** download the file ending in `.deb` from the [latest release](https://github.com/HayTree2/Cadence-releases/releases/latest), then in the folder you saved it:
+### Which file for your system
+
+| Your system | File to use |
+|---|---|
+| Ubuntu 24.04 or newer, Debian 13 or newer, Linux Mint 22, Pop!_OS 24.04 | `.deb` |
+| Very new non-Debian systems, such as an up-to-date Arch or Fedora 44 | `.AppImage` |
+| Older Fedora, Linux Mint 21, Ubuntu 22.04 or older | Neither file will run |
+
+Only Ubuntu 26.04 has actually been tested. The rest follows from the system library versions the files need.
+
+**The `.deb` file:** download the file ending in `.deb` from the [latest release](https://github.com/HayTree2/Cadence-releases/releases/latest), then in the folder you saved it:
 
 ```sh
 sudo apt install ./Cadence_0.1.0_amd64.deb
 ```
 
-**Ubuntu 26.04 or a similarly new system:** you can use the `.AppImage` file instead. It will not start on older ones.
+**The `.AppImage` file:** download it from the same page, then run:
 
 ```sh
 chmod +x Cadence_0.1.0_amd64.AppImage
@@ -50,7 +60,7 @@ chmod +x Cadence_0.1.0_amd64.AppImage
 - Playlists with your own cropped pictures, liked songs and a queue
 - Add to playlist, play next and more from the right-click menu
 - Your own background picture, accent colours, dark or light theme
-- Blossoms, fireflies, stars or snow
+- Blossoms, fireflies or stars
 - Keyboard shortcuts
 
 Cadence is not affiliated with or endorsed by YouTube. Its YouTube features do not follow YouTube's Terms of Service.
