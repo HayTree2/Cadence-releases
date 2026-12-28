@@ -18,6 +18,24 @@ A music player for your own files and YouTube.
 3. Open the downloaded file. If your phone asks, allow your browser to install unknown apps.
 4. Press **Install**, then open **Cadence**.
 
+### If your phone blocks the install
+
+Android is starting to block apps from developers Google has not verified, including Cadence. It began on 30 September 2026 in Brazil, Indonesia, Singapore and Thailand, and is due elsewhere in 2027. There are two ways around it. Menu names can differ between phones.
+
+**On the phone (one 24-hour wait):**
+
+1. Turn on **Developer options**: in **Settings → About phone**, tap **Build number** seven times.
+2. In **Developer options**, turn on **Allow Unverified Packages**.
+3. Restart the phone, then wait 24 hours.
+4. Confirm, and allow unverified apps for 7 days or indefinitely.
+5. Install the file as above.
+
+**From a computer (no wait):** turn on **USB debugging** on the phone, connect it by cable, and with [Android platform tools](https://developer.android.com/tools/releases/platform-tools) run:
+
+```sh
+adb install -r Cadence-0.1.0-arm64-v8a.apk
+```
+
 The Android version is early: it has only been tested on an emulator. It does **not** update itself; download the new file and install it over the old one.
 
 ## Install (Linux, 64-bit PC)
