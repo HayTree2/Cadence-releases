@@ -77,7 +77,7 @@ chmod +x Cadence_1.1.1_amd64.AppImage
 - **Wrapped:** your top songs, artists, albums and minutes. It counts January 1 to December 5 and opens on December 6, and everything stays on your device. Update before January 1 to count the whole year.
 - Your library with album art, sorted by album, track number or release year
 - YouTube search for songs, albums, artists and playlists, with artist pages
-- Equalizer (on Android, for your own files only)
+- Equalizer 
 - Last.fm scrobbling: connect your account in **Settings**
 - Playlists with your own cropped pictures, drag to re-arrange, total time, liked songs and a queue
 - Add to playlist, play next and more from the right-click menu
