@@ -33,7 +33,7 @@ Android is starting to block apps from developers Google has not verified, inclu
 **From a computer (no wait):** turn on **USB debugging** on the phone, connect it by cable, and with [Android platform tools](https://developer.android.com/tools/releases/platform-tools) run:
 
 ```sh
-adb install -r Cadence-1.1.0-arm64-v8a.apk
+adb install -r Cadence-1.1.1-arm64-v8a.apk
 ```
 
 The Android version works, but expect some bugs. It does **not** update itself; download the new file and install it over the old one.
@@ -55,14 +55,14 @@ Only Ubuntu 26.04 has actually been tested. The rest follows from the system lib
 **The `.deb` file:** download the file ending in `.deb` from the [latest release](https://github.com/HayTree2/Cadence-releases/releases/latest), then in the folder you saved it:
 
 ```sh
-sudo apt install ./Cadence_1.1.0_amd64.deb
+sudo apt install ./Cadence_1.1.1_amd64.deb
 ```
 
 **The `.AppImage` file:** download it from the same page, then run:
 
 ```sh
-chmod +x Cadence_1.1.0_amd64.AppImage
-./Cadence_1.1.0_amd64.AppImage
+chmod +x Cadence_1.1.1_amd64.AppImage
+./Cadence_1.1.1_amd64.AppImage
 ```
 
 ## Getting started
@@ -78,6 +78,7 @@ chmod +x Cadence_1.1.0_amd64.AppImage
 - Your library with album art, sorted by album, track number or release year
 - YouTube search for songs, albums, artists and playlists, with artist pages
 - Equalizer (on Android, for your own files only)
+- Last.fm scrobbling: connect your account in **Settings**
 - Playlists with your own cropped pictures, drag to re-arrange, total time, liked songs and a queue
 - Add to playlist, play next and more from the right-click menu
 - Your own background picture, accent colours, dark or light theme
