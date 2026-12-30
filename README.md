@@ -33,10 +33,10 @@ Android is starting to block apps from developers Google has not verified, inclu
 **From a computer (no wait):** turn on **USB debugging** on the phone, connect it by cable, and with [Android platform tools](https://developer.android.com/tools/releases/platform-tools) run:
 
 ```sh
-adb install -r Cadence-1.1.1-arm64-v8a.apk
+adb install -r Cadence-1.2.0-arm64-v8a.apk
 ```
 
-The Android version works, but expect some bugs. It does **not** update itself; download the new file and install it over the old one.
+The Android version works, but expect some bugs. From 1.2.0 it tells you when a new version is out and gives you a **Download** button; install the file over the old one. If you have an older version, do that by hand once.
 
 ## Install (Linux, 64-bit PC)
 
@@ -55,14 +55,14 @@ Only Ubuntu 26.04 has actually been tested. The rest follows from the system lib
 **The `.deb` file:** download the file ending in `.deb` from the [latest release](https://github.com/HayTree2/Cadence-releases/releases/latest), then in the folder you saved it:
 
 ```sh
-sudo apt install ./Cadence_1.1.1_amd64.deb
+sudo apt install ./Cadence_1.2.0_amd64.deb
 ```
 
 **The `.AppImage` file:** download it from the same page, then run:
 
 ```sh
-chmod +x Cadence_1.1.1_amd64.AppImage
-./Cadence_1.1.1_amd64.AppImage
+chmod +x Cadence_1.2.0_amd64.AppImage
+./Cadence_1.2.0_amd64.AppImage
 ```
 
 ## Getting started
@@ -74,16 +74,18 @@ chmod +x Cadence_1.1.1_amd64.AppImage
 
 ## Features
 
+- **Lyrics:** press the mic button. They come from your song's own lyrics file or tags, otherwise from [LRCLIB](https://lrclib.net), which is sent the title, artist, album and length. Untick **Search online** to stop that.
+- **Your week:** your top artist, song and album of the last 7 days, kept on your device
+- **Android:** music controls in your notifications and on the lock screen, and pausing for calls and other apps
 - **Wrapped:** your top songs, artists, albums and minutes. It counts January 1 to December 5 and opens on December 6, and everything stays on your device. Update before January 1 to count the whole year.
 - Your library with album art, sorted by album, track number or release year
 - YouTube search for songs, albums, artists and playlists, with artist pages
-- Equalizer 
+- Equalizer
 - Last.fm scrobbling: connect your account in **Settings**
 - Playlists with your own cropped pictures, drag to re-arrange, total time, liked songs and a queue
 - Add to playlist, play next and more from the right-click menu
 - Your own background picture, accent colours, dark or light theme
 - Blossoms, fireflies or stars
-- Keyboard shortcuts
 
 Cadence is not affiliated with or endorsed by YouTube.
 
